@@ -1,0 +1,220 @@
+{
+  "label": "Synthetic rendered orthographic masks with known cameras and voxel truth; no AI model",
+  "startSeed": 101,
+  "seedsPerRegime": 12,
+  "grid": {
+    "x": 22,
+    "y": 16,
+    "z": 12
+  },
+  "results": {
+    "singleView": {
+      "cases": 84,
+      "macroIoU": 0.276,
+      "macroPrecision": 0.2807,
+      "macroRecall": 0.9535,
+      "microIoU": 0.2703,
+      "meanComponents": 2.1429,
+      "consistent": 0,
+      "consistentButIoUBelow90": 0,
+      "mismatch": 0,
+      "insufficient": 84
+    },
+    "threeViews": {
+      "cases": 84,
+      "macroIoU": 0.8561,
+      "macroPrecision": 0.9237,
+      "macroRecall": 0.9324,
+      "microIoU": 0.8326,
+      "meanComponents": 2.1429,
+      "consistent": 74,
+      "consistentButIoUBelow90": 38,
+      "mismatch": 10,
+      "insufficient": 0
+    }
+  },
+  "byRegime": {
+    "separated": {
+      "singleView": {
+        "cases": 12,
+        "macroIoU": 0.2874,
+        "macroPrecision": 0.2874,
+        "macroRecall": 1,
+        "microIoU": 0.2874,
+        "meanComponents": 2,
+        "consistent": 0,
+        "consistentButIoUBelow90": 0,
+        "mismatch": 0,
+        "insufficient": 12
+      },
+      "threeViews": {
+        "cases": 12,
+        "macroIoU": 1,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "microIoU": 1,
+        "meanComponents": 2,
+        "consistent": 12,
+        "consistentButIoUBelow90": 0,
+        "mismatch": 0,
+        "insufficient": 0
+      }
+    },
+    "aligned": {
+      "singleView": {
+        "cases": 12,
+        "macroIoU": 0.3125,
+        "macroPrecision": 0.3125,
+        "macroRecall": 1,
+        "microIoU": 0.3125,
+        "meanComponents": 2,
+        "consistent": 0,
+        "consistentButIoUBelow90": 0,
+        "mismatch": 0,
+        "insufficient": 12
+      },
+      "threeViews": {
+        "cases": 12,
+        "macroIoU": 1,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "microIoU": 1,
+        "meanComponents": 2,
+        "consistent": 12,
+        "consistentButIoUBelow90": 0,
+        "mismatch": 0,
+        "insufficient": 0
+      }
+    },
+    "concave": {
+      "singleView": {
+        "cases": 12,
+        "macroIoU": 0.3,
+        "macroPrecision": 0.3,
+        "macroRecall": 1,
+        "microIoU": 0.2993,
+        "meanComponents": 2,
+        "consistent": 0,
+        "consistentButIoUBelow90": 0,
+        "mismatch": 0,
+        "insufficient": 12
+      },
+      "threeViews": {
+        "cases": 12,
+        "macroIoU": 0.783,
+        "macroPrecision": 0.783,
+        "macroRecall": 1,
+        "microIoU": 0.7798,
+        "meanComponents": 2,
+        "consistent": 12,
+        "consistentButIoUBelow90": 12,
+        "mismatch": 0,
+        "insufficient": 0
+      }
+    },
+    "cavity": {
+      "singleView": {
+        "cases": 12,
+        "macroIoU": 0.2648,
+        "macroPrecision": 0.2648,
+        "macroRecall": 1,
+        "microIoU": 0.2647,
+        "meanComponents": 2,
+        "consistent": 0,
+        "consistentButIoUBelow90": 0,
+        "mismatch": 0,
+        "insufficient": 12
+      },
+      "threeViews": {
+        "cases": 12,
+        "macroIoU": 0.683,
+        "macroPrecision": 0.683,
+        "macroRecall": 1,
+        "microIoU": 0.6833,
+        "meanComponents": 2,
+        "consistent": 12,
+        "consistentButIoUBelow90": 12,
+        "mismatch": 0,
+        "insufficient": 0
+      }
+    },
+    "occluded": {
+      "singleView": {
+        "cases": 12,
+        "macroIoU": 0.1859,
+        "macroPrecision": 0.1859,
+        "macroRecall": 1,
+        "microIoU": 0.1862,
+        "meanComponents": 2,
+        "consistent": 0,
+        "consistentButIoUBelow90": 0,
+        "mismatch": 0,
+        "insufficient": 12
+      },
+      "threeViews": {
+        "cases": 12,
+        "macroIoU": 1,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "microIoU": 1,
+        "meanComponents": 2,
+        "consistent": 12,
+        "consistentButIoUBelow90": 0,
+        "mismatch": 0,
+        "insufficient": 0
+      }
+    },
+    "corrupted": {
+      "singleView": {
+        "cases": 12,
+        "macroIoU": 0.2441,
+        "macroPrecision": 0.2769,
+        "macroRecall": 0.6748,
+        "microIoU": 0.2441,
+        "meanComponents": 3,
+        "consistent": 0,
+        "consistentButIoUBelow90": 0,
+        "mismatch": 0,
+        "insufficient": 12
+      },
+      "threeViews": {
+        "cases": 12,
+        "macroIoU": 0.6748,
+        "macroPrecision": 1,
+        "macroRecall": 0.6748,
+        "microIoU": 0.6744,
+        "meanComponents": 3,
+        "consistent": 12,
+        "consistentButIoUBelow90": 12,
+        "mismatch": 0,
+        "insufficient": 0
+      }
+    },
+    "temporal": {
+      "singleView": {
+        "cases": 12,
+        "macroIoU": 0.3376,
+        "macroPrecision": 0.3376,
+        "macroRecall": 1,
+        "microIoU": 0.3376,
+        "meanComponents": 2,
+        "consistent": 0,
+        "consistentButIoUBelow90": 0,
+        "mismatch": 0,
+        "insufficient": 12
+      },
+      "threeViews": {
+        "cases": 12,
+        "macroIoU": 0.8517,
+        "macroPrecision": 1,
+        "macroRecall": 0.8517,
+        "microIoU": 0.8515,
+        "meanComponents": 2,
+        "consistent": 2,
+        "consistentButIoUBelow90": 2,
+        "mismatch": 10,
+        "insufficient": 0
+      }
+    }
+  }
+}
